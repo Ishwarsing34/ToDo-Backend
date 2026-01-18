@@ -22,7 +22,7 @@ app.use(
     cors({
         origin: [
             "http://localhost:5173",      // local dev
-            "https://YOUR_FRONTEND.vercel.app"
+            "https://todo-frontend-6rx2.onrender.com"
         ],
         credentials: true
     })
