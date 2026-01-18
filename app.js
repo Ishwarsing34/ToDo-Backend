@@ -32,12 +32,14 @@ app.use(
 const UserRoutes = require("./routes/user.routes");
 app.use("/api", UserRoutes);
 
+
+const MYPORT = process.env.PORT
 // server start
 (async () => {
     try {
         await connect();
-        app.listen(3000, () => {
-            console.log("APP is running on PORT 3000");
+        app.listen(MYPORT, () => {
+            console.log(`APP IS RUNNING AT ${MYPORT}`);
         });
     } catch (err) {
         console.error("Server failed to start:", err.message);
